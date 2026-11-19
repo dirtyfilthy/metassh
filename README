@@ -1,6 +1,9 @@
 metaSSH session plugin for metasploit v0.1
 ==========================================
 
+STATUS: not actively developed. I'm not fixing bugs or adding features,
+but I'll look at pull requests when I can. Forks welcome.
+
 metaSSH is a session plugin for metasploit that gives you a meterpreter like interface over an ssh connection. When I started writing this code I just wanted to be able to cleanly reverse pivot over ssh from within metasploit but I guess I got a bit carried away. 
 
 
